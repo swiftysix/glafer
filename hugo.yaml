@@ -1,3 +1,4 @@
-baseURL: https://example.org/
-locale: en-us
-title: My New Hugo Project
+baseURL: https://glafer.ch/
+locale: de-ch
+title: Miis Glafer ebe!
+theme: ["PaperMod"]
